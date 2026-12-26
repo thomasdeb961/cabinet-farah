@@ -75,7 +75,7 @@ sequenceDiagram
 | Minimisation | Aucune donnée de santé. Seules les données nécessaires au rendez-vous sont collectées. |
 | Droit d'accès et de rectification | Modification des informations depuis l'espace patient |
 | Droit à l'effacement | Suppression du compte depuis l'espace patient, en cascade sur les patients, les rendez-vous et les jetons |
-| Durées de conservation | Données patient : 3 ans après le dernier rendez-vous *(à valider)*. Messages et journaux : 12 mois, avec suppression automatique. |
+| Durées de conservation | Données patient : 3 ans après le dernier rendez-vous. Messages et journaux : 12 mois, avec suppression automatique. |
 | Hébergement | Serveurs situés dans l'Union européenne |
 | Cookies | Uniquement les cookies nécessaires au fonctionnement, sans traceur publicitaire |
 | Documentation | Registre des traitements et politique de confidentialité fournis au client |

@@ -119,18 +119,20 @@ Priorités MoSCoW : **M** indispensable, **S** important, **C** souhaitable, **W
 
 ## 4.4 Règles métier
 
+Les valeurs ci-dessous (délais, temps tampon, validation des premières consultations) ont été validées par M. Farah en décembre 2026. Elles restent modifiables dans le back-office (table `parametre`).
+
 | ID | Règle |
 |---|---|
 | RG-01 | Un créneau n'est proposé que dans les horaires d'ouverture, hors absences, et s'il ne chevauche aucun rendez-vous actif. |
-| RG-02 | La durée du créneau dépend de la prestation (45 min ou 1 h 30), plus un temps tampon de 15 min *(à valider)*. |
+| RG-02 | La durée du créneau dépend de la prestation (45 min ou 1 h 30), plus un temps tampon de 15 min. |
 | RG-03 | Deux rendez-vous actifs ne peuvent jamais se chevaucher, y compris en cas de réservations simultanées. |
-| RG-04 | Réservation au plus tard 24 h avant et au plus tôt 60 jours avant *(à valider)*. |
+| RG-04 | Réservation au plus tard 24 h avant et au plus tôt 60 jours avant. |
 | RG-05 | Un bilan ou un accompagnement exige une première consultation honorée. Une restitution exige un bilan honoré. |
 | RG-06 | Le bilan complet regroupe 4 séances dans un ordre fixe, pour un tarif global de 500 €. |
-| RG-07 | Annulation en ligne possible jusqu'à 48 h avant *(à valider)*. Au-delà, il faut appeler le cabinet. |
+| RG-07 | Annulation en ligne possible jusqu'à 48 h avant. Au-delà, il faut appeler le cabinet. |
 | RG-08 | Pour un patient mineur, le titulaire du compte est le représentant légal. Âge minimum : 6 ans. |
 | RG-09 | Statuts d'un rendez-vous : en attente, confirmé, annulé par le patient, annulé par le praticien, honoré, non honoré. |
-| RG-10 | Les premières consultations restent « en attente » jusqu'à validation du praticien *(à valider)*. |
+| RG-10 | Les premières consultations restent « en attente » jusqu'à validation du praticien. |
 | RG-11 | E-mails envoyés à la réservation, à la confirmation, à l'annulation, et rappel 24 h avant. |
 | RG-12 | Un compte ne peut pas avoir plus de deux rendez-vous en attente en même temps. |
 

@@ -16,7 +16,7 @@
 
 ### Pourquoi pas le cycle en V
 
-- Certaines règles métier ne sont **pas encore validées** par le client (délais d'annulation, temps entre deux rendez-vous, validation des premières consultations). Le cycle en V suppose un besoin figé dès le départ.
+- Plusieurs règles métier (délais d'annulation, temps entre deux rendez-vous, validation des premières consultations) n'ont été fixées qu'après plusieurs échanges avec le client, et pourront encore évoluer à l'usage. Le cycle en V suppose un besoin figé dès le départ.
 - Le praticien n'a jamais utilisé d'outil de réservation : il découvrira ses vrais besoins **en voyant l'application**. Un retour en fin de projet arriverait trop tard.
 - Le projet doit aussi suivre le calendrier de la formation, avec des livrables intermédiaires réguliers.
 
