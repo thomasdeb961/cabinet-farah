@@ -2,7 +2,7 @@
 
 Projet présenté pour le titre professionnel **Concepteur Développeur d'Applications** (RNCP 37873, niveau 6).
 
-Application web pour le cabinet de neuropsychologie de M. Massio Farah, à Lille : un site de présentation multi-pages, une prise de rendez-vous en ligne, un espace patient et un back-office pour le praticien.
+Application web pour le cabinet de neuropsychologie de M. Massio Farah, à Lille : un site de présentation multi-pages, la réservation des parcours de bilan (en complément de Doctolib, qui gère les premières consultations), un espace patient et un back-office pour le praticien.
 
 > Auteur : Thomas · Démarrage : novembre 2026 · Statut : analyse et conception
 
@@ -24,13 +24,13 @@ Application web pour le cabinet de neuropsychologie de M. Massio Farah, à Lille
 | Bloc | Compétence | Où dans le projet |
 |---|---|---|
 | 1 | C1 · Installer et configurer son environnement de travail | Docker, Git, ESLint ([outils](docs/06-outils-et-technologies.md)) |
-| 1 | C2 · Développer des interfaces utilisateur | Site public, réservation, espace patient, back-office |
-| 1 | C3 · Développer des composants métier | Calcul des créneaux, parcours de bilan, annulation |
+| 1 | C2 · Développer des interfaces utilisateur | Site public (dont Qui suis-je et galerie), réservation des bilans, espace patient, back-office |
+| 1 | C3 · Développer des composants métier | Parcours de bilan (invitation, ordre des séances), calcul des créneaux, annulation |
 | 1 | C4 · Contribuer à la gestion d'un projet informatique | [Méthodologie](docs/05-methodologie.md), tableau Kanban, conventions Git |
 | 2 | C5 · Analyser les besoins et maquetter une application | Docs 1 à 4, maquettes Figma |
 | 2 | C6 · Définir l'architecture logicielle | Architecture en couches, API REST |
 | 2 | C7 · Concevoir et mettre en place une base de données relationnelle | MCD, MLD, script PostgreSQL |
-| 2 | C8 · Développer des composants d'accès aux données SQL et NoSQL | Repositories PostgreSQL, journaux MongoDB |
+| 2 | C8 · Développer des composants d'accès aux données SQL et NoSQL | Repositories PostgreSQL, journaux et images (GridFS) dans MongoDB |
 | 3 | C9 · Préparer et exécuter les plans de tests | Tests unitaires, d'intégration, de bout en bout |
 | 3 | C10 · Préparer et documenter le déploiement | Procédure, scripts, environnements |
 | 3 | C11 · Contribuer à la mise en production DevOps | CI/CD GitHub Actions, conteneurs |

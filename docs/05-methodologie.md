@@ -17,7 +17,7 @@
 ### Pourquoi pas le cycle en V
 
 - Plusieurs règles métier (délais d'annulation, temps entre deux rendez-vous, validation des premières consultations) n'ont été fixées qu'après plusieurs échanges avec le client, et pourront encore évoluer à l'usage. Le cycle en V suppose un besoin figé dès le départ.
-- Le praticien n'a jamais utilisé d'outil de réservation : il découvrira ses vrais besoins **en voyant l'application**. Un retour en fin de projet arriverait trop tard.
+- Le besoin a déjà évolué pendant le cadrage : le praticien est passé à la réservation Doctolib, et le projet a été recentré sur les parcours de bilan. D'autres ajustements viendront **en voyant l'application**. Un retour en fin de projet arriverait trop tard.
 - Le projet doit aussi suivre le calendrier de la formation, avec des livrables intermédiaires réguliers.
 
 ### Pourquoi pas un Scrum « pur »
@@ -54,9 +54,9 @@ Une user story est terminée quand :
 |---|---|---|
 | 0 · Cadrage | nov. – déc. 2026 | Besoins, charte, maquettes, modèle de données |
 | 1 | janv. 2027 | Environnement Docker, squelette front et back, CI, site public |
-| 2 | févr. 2027 | Authentification, horaires, calcul des créneaux |
-| 3 | mars 2027 | Réservation, e-mails, espace patient |
-| 4 | avr. 2027 | Back-office, agenda, prestations, tableau de bord |
+| 2 | févr. 2027 | Authentification, invitations, plages bilans, calcul des créneaux |
+| 3 | mars 2027 | Réservation des séances, parcours, e-mails, espace patient |
+| 4 | avr. 2027 | Back-office : agenda, parcours en cours, demandes, contenus, galerie photos |
 | 5 | mai 2027 | Tests de bout en bout, sécurité, recette avec le client, mise en production |
 | — | juin 2027 | Dossier projet, présentation, passage blanc (25/06) |
 

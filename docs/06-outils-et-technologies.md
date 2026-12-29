@@ -67,7 +67,9 @@ Critères communs à tous les choix :
 
 ### Base NoSQL
 
-**Choix : MongoDB**, pour les journaux d'activité, les messages de contact et les statistiques de visites.
+**Choix : MongoDB**, pour les journaux d'activité, les demandes spécifiques et les **images de la galerie** (stockées avec GridFS).
+
+- L'hébergement gratuit de l'API (Render) n'a pas de disque permanent : un fichier enregistré sur le serveur disparaît à chaque redémarrage. Stocker les photos dans MongoDB avec GridFS règle ce problème sans service payant supplémentaire. Les photos sont redimensionnées et compressées à l'envoi, donc le volume reste faible.
 
 - Ces données sont volumineuses, peu liées entre elles, de structure variable, et doivent expirer automatiquement. MongoDB gère tout cela nativement (index TTL).
 - Les rendez-vous et les patients restent dans PostgreSQL, parce qu'ils exigent des transactions et des contraintes d'intégrité.

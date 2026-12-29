@@ -28,6 +28,22 @@
 | **A09 · Journalisation insuffisante** | Une attaque passe inaperçue | Journal de sécurité dans MongoDB : connexions réussies et échouées, blocages, actions du back-office. Adresses IP hachées. Conservation 12 mois. |
 | **A10 · Falsification de requête côté serveur (SSRF)** | — | L'API n'appelle aucune URL fournie par l'utilisateur. |
 
+### Envoi de photos (galerie, page Qui suis-je)
+
+L'envoi de fichiers est une source classique de failles. Mesures prévues :
+
+- envoi réservé au praticien connecté ;
+- types acceptés limités à JPEG, PNG et WebP, vérifiés sur le **contenu réel** du fichier et pas seulement sur son extension ;
+- taille maximale de 5 Mo ;
+- image **ré-encodée** côté serveur (bibliothèque sharp), ce qui supprime les métadonnées (position GPS, appareil) et tout contenu caché ;
+- nom de fichier généré par le serveur, jamais celui fourni par l'utilisateur.
+
+### Invitations aux parcours de bilan
+
+- Lien à usage unique, valable 30 jours, contenant un jeton aléatoire long.
+- Seul le hash du jeton est stocké en base.
+- Le jeton est invalidé dès son utilisation.
+
 ## 7.3 Authentification et sessions
 
 ```mermaid
